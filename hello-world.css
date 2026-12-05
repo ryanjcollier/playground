@@ -1,0 +1,16 @@
+:root { color-scheme: dark; font-family: system-ui, -apple-system, sans-serif; }
+* { box-sizing: border-box; }
+body {
+  min-height: 100vh; min-height: 100svh; margin: 0; display: grid; place-items: center;
+  padding: 1.5rem; color: #faf7ff;
+  background:
+    radial-gradient(ellipse at 75% 16%, #7547d4 0, transparent 55%),
+    radial-gradient(ellipse at 18% 87%, #175871 0, transparent 51%),
+    linear-gradient(150deg, #191636, #090b20 72%);
+}
+main {
+  padding: clamp(1.25rem, 7vw, 5rem); text-align: center;
+  border: 1px solid #d2bdff60; border-radius: 2rem;
+  background: #10112cb8; box-shadow: 0 1.6rem 6rem #07081d99, inset 0 1px #ede1ff30;
+}
+h1 { margin: 0; font-weight: 800; font-size: clamp(3rem, 10vw, 8rem); line-height: .98; letter-spacing: -.075em; text-wrap: balance; text-shadow: 0 0 2rem #b29bff65; }
